@@ -20,7 +20,33 @@
 
 ## 🚀 À propos du projet
 
-Expliquez ici l'objectif de votre projet, le problème qu'il résout et ce qui vous a motivé à le créer.
+Le nom du projet est : All Dressed
+ Une référence au type de pizza qui possède toutes les garnitures offertes mais aussi un jeu de mot car all dressed pourrait se traduire en tout habillé faisant référence à l'aspect fashion 
+
+Le Site web de nouvelle et critique des arts relier à la mode du point de vue de l'artiste et du consommateur et l'influence de la mode ou les sphères relier à celle-ci comme la musique et les films / photographie
+ 
+Cela s'adresse aux jeunes qui intéresse à l'art local et les sous culture cherchant des artistes ayant les même valeurs et enjeux important. 
+Le besoin qui est satisfait est de Permettre de mettre en avant des artistes émergent tout en mettant une emphase sur une diversités dans les types d'art mais aussi apporté un aspect plus convivial et simple de la médiatisation de l'art.
+
+Brainstorm d’idées de détails à incorporer au site pour le rendre plus esthétique et faisant référence au jeu de mot all dressed: 
+-	Une thématique restaurant chaleureux avec les couleurs choisis 
+-	Une barre de navigation en roue comme une forme de pizza (à tester voir si c’est possible)
+-	Texte sur des tickets de order up au lieu de zone de texte typique 
+-	Page d’acceuil présenté comme un menu
+-	Jeu de mot ex: le slang serving
+
+ 5. Quel est votre objectif principal ? 
+• Faire connaître le projet 
+• Attirer des visiteurs sur un site Web 
+• Obtenir des clients ou des ventes
+ • Promouvoir un événement
+ • Développer une communauté
+
+ 6. Votre projet est-il déjà présent sur Internet ?
+ • Oui, il possède un site Web et/ou des réseaux sociaux
+ • Il possède seulement des réseaux sociaux
+ • Non, il n'a pas encore de présence en ligne
+
 
 ---
 
