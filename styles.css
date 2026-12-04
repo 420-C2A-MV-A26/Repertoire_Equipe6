@@ -24,7 +24,7 @@ body {
 .page {
   display: flex;
   width: min(100%, 1224px);
-  aspect-ratio: 1224 / 792;
+  min-height: clamp(580px, 64.7vw, 792px);
   flex-direction: column;
   margin: 0 auto;
   overflow: hidden;
@@ -84,15 +84,15 @@ body {
 .service-strip {
   display: flex;
   width: 60%;
-  min-height: 28px;
+  min-height: 34px;
   flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 14px;
   margin: clamp(10px, 1.2vw, 15px) auto 0;
   background: var(--green);
   color: white;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-align: center;
@@ -102,13 +102,18 @@ body {
 .menu {
   min-height: 280px;
   flex: 1 0 auto;
-  padding: 24px 20% 60px;
+  padding: 24px 20% 26px;
 }
 
 .menu-columns {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 5%;
+  grid-template-columns: minmax(0, 640px);
+  justify-content: center;
+  gap: 22px;
+}
+
+.menu-group {
+  width: 100%;
 }
 
 .menu-group h2 {
@@ -116,7 +121,7 @@ body {
   padding-bottom: 6px;
   border-bottom: 1px solid var(--rule);
   color: var(--green);
-  font-size: 14px;
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: 0.11em;
   text-transform: uppercase;
@@ -124,7 +129,7 @@ body {
 
 .menu-item {
   display: flex;
-  min-height: 92px;
+  min-height: 80px;
   align-items: flex-start;
   justify-content: space-between;
   gap: 14px;
@@ -135,22 +140,22 @@ body {
   display: block;
   color: var(--green);
   font-family: var(--display);
-  font-size: clamp(17px, 2vw, 21px);
+  font-size: clamp(24px, 2.5vw, 32px);
   line-height: 1.05;
 }
 
 .menu-item small {
   display: block;
-  margin-top: 4px;
+  margin-top: 6px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 15px;
   line-height: 1.35;
 }
 
 .item-number {
-  padding-top: 2px;
+  padding-top: 4px;
   color: var(--green);
-  font-size: 12px;
+  font-size: 17px;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -181,7 +186,7 @@ body {
 }
 
 .footer span {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-align: center;
@@ -195,7 +200,7 @@ body {
   }
 
   .page {
-    aspect-ratio: auto;
+    min-height: 0;
     box-shadow: none;
   }
 
