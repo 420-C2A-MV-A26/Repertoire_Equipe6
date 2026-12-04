@@ -67,7 +67,7 @@ Font
 
 
 ## 📦 IA
- Figma :
+Vscode:
  
 https://www.figma.com/design/w4WZz16HBUwo02v9KBYE0e/Sans-titre?node-id=10-46&t=jlQQMfrRimWRXCjH-1 modifie le index pour que les texte sois comme se dossier figma 
 
