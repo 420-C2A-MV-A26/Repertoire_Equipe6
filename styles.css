@@ -84,19 +84,24 @@ body {
 .service-strip {
   display: flex;
   width: 60%;
-  min-height: 34px;
+  min-height: 44px;
   flex: 0 0 auto;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 0;
   margin: clamp(10px, 1.2vw, 15px) auto 0;
   background: var(--green);
   color: white;
-  font-size: 12px;
+  font-size: 20px;
   font-weight: 700;
-  letter-spacing: 0.12em;
   text-align: center;
-  text-transform: uppercase;
+}
+
+.service-strip small {
+  font-size: 9px;
+  font-weight: 400;
+  line-height: 1;
 }
 
 .menu {
@@ -107,9 +112,9 @@ body {
 
 .menu-columns {
   display: grid;
-  grid-template-columns: minmax(0, 640px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   justify-content: center;
-  gap: 22px;
+  gap: 3%;
 }
 
 .menu-group {
@@ -234,6 +239,12 @@ body {
   .menu {
     min-height: 400px;
     padding: 30px 7% 50px;
+  }
+}
+
+@media (max-width: 760px) {
+  .menu-columns {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
