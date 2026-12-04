@@ -1,0 +1,254 @@
+:root {
+  color-scheme: light;
+  --ink: #11110f;
+  --paper: #fffefa;
+  --green: #304d3a;
+  --muted: #65655e;
+  --rule: #a9aaa2;
+  --display: Didot, "Bodoni 72", "Times New Roman", serif;
+  --sans: "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: clamp(16px, 4vw, 56px);
+  background: #e9e7df;
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+.page {
+  display: flex;
+  width: min(100%, 1224px);
+  aspect-ratio: 1224 / 792;
+  flex-direction: column;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: 0 18px 70px rgb(22 22 18 / 12%);
+}
+
+.masthead {
+  position: relative;
+  display: grid;
+  height: clamp(155px, 15.5vw, 190px);
+  flex: 0 0 auto;
+  place-items: center;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.wordmark {
+  z-index: 1;
+  display: block;
+  width: min(70%, 760px);
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+
+.wordmark-image {
+  display: block;
+  width: 100%;
+}
+
+.wordmark-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: screen;
+}
+
+.fashion-mark {
+  position: absolute;
+  right: 7%;
+  bottom: 0;
+  width: 82px;
+  height: 145px;
+  overflow: hidden;
+}
+
+.fashion-mark img {
+  position: absolute;
+  top: -230px;
+  left: -60px;
+  width: 350px;
+  max-width: none;
+}
+
+.service-strip {
+  display: flex;
+  width: 60%;
+  min-height: 28px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: clamp(10px, 1.2vw, 15px) auto 0;
+  background: var(--green);
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.menu {
+  min-height: 280px;
+  flex: 1 0 auto;
+  padding: 24px 20% 60px;
+}
+
+.menu-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5%;
+}
+
+.menu-group h2 {
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.menu-item {
+  display: flex;
+  min-height: 92px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 3px 0 8px;
+}
+
+.menu-item strong {
+  display: block;
+  color: var(--green);
+  font-family: var(--display);
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.05;
+}
+
+.menu-item small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.item-number {
+  padding-top: 2px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.checkerboard {
+  height: 52px;
+  flex: 0 0 auto;
+  background-color: white;
+  background-image:
+    linear-gradient(45deg, var(--ink) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--ink) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--ink) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--ink) 75%);
+  background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+  background-size: 28px 28px;
+}
+
+.footer {
+  display: flex;
+  min-height: 58px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 9%;
+  background: var(--ink);
+  color: white;
+}
+
+.footer span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0;
+    background: var(--paper);
+  }
+
+  .page {
+    aspect-ratio: auto;
+    box-shadow: none;
+  }
+
+  .masthead {
+    height: 150px;
+  }
+
+  .wordmark {
+    width: 70%;
+  }
+
+  .fashion-mark {
+    right: 2%;
+    width: 62px;
+    height: 110px;
+  }
+
+  .fashion-mark img {
+    top: -175px;
+    left: -46px;
+    width: 266px;
+  }
+
+  .service-strip {
+    width: 82%;
+    min-height: 32px;
+    gap: 8px;
+    font-size: 9px;
+  }
+
+  .menu {
+    min-height: 400px;
+    padding: 30px 7% 50px;
+  }
+}
+
+@media (max-width: 420px) {
+  .wordmark {
+    width: 68%;
+  }
+
+  .fashion-mark {
+    width: 56px;
+    height: 100px;
+  }
+
+  .fashion-mark img {
+    top: -159px;
+    left: -42px;
+    width: 242px;
+  }
+
+  .menu-columns {
+    gap: 18px;
+  }
+}
