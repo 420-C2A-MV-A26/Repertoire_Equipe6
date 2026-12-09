@@ -67,8 +67,20 @@ Font
 
 
 ## 📦 IA
+Vscode:
+ 
+https://www.figma.com/design/w4WZz16HBUwo02v9KBYE0e/Sans-titre?node-id=10-46&t=jlQQMfrRimWRXCjH-1 modifie le index pour que les texte sois comme se dossier figma 
+
+stop
+
+change index texte to be likw shown in the figma document
+
+change the layout to be the same
+
+change the blogue and contacte title
 
 
+use the same texte provided in the figma preview dont add text and make it so that the text appears once the mouse is drag on the coresponding image
 
 ## 💡 Utilisation
 
