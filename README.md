@@ -79,6 +79,9 @@ change the layout to be the same
 
 change the blogue and contacte title
 
+
+use the same texte provided in the figma preview dont add text and make it so that the text appears once the mouse is drag on the coresponding image
+
 ## 💡 Utilisation
 
 1. Ouvrez votre navigateur à l'adresse : 
