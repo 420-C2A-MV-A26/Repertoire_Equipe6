@@ -331,8 +331,15 @@ body {
   font-weight: 900;
   line-height: 1.1;
   opacity: 0;
+  text-decoration: none;
   visibility: hidden;
   animation: reveal-next-collection 300ms ease 10s forwards;
+}
+
+.next-collection:hover,
+.next-collection:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 @keyframes reveal-next-collection {
@@ -391,6 +398,60 @@ body {
   opacity: 1;
   transform: translateY(0);
   visibility: visible;
+}
+
+.spring-summer-page {
+  min-height: 0;
+  aspect-ratio: 1224 / 792;
+  display: grid;
+  grid-template-rows: 24% 61% 7% 8%;
+}
+
+.spring-summer-page .masthead {
+  height: 100%;
+  min-height: 0;
+}
+
+.spring-summer-page .wordmark {
+  width: min(62%, 760px);
+}
+
+.spring-summer-page .season-gallery {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  padding: 0 10px;
+}
+
+.spring-summer-page .season-heading {
+  flex: 0 0 auto;
+}
+
+.spring-summer-page .season-title {
+  font-size: clamp(24px, 2.55vw, 34px);
+}
+
+.spring-summer-page .season-grid {
+  min-height: 0;
+  flex: 1 1 auto;
+}
+
+.spring-summer-page .look-card {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+}
+
+.spring-summer-page .look-card img {
+  aspect-ratio: 0.68;
+  flex: 0 0 auto;
+}
+
+.spring-summer-page .look-caption {
+  min-height: 0;
+  flex: 1 1 auto;
+  font-size: clamp(9px, 0.85vw, 11px);
+  line-height: 1.4;
 }
 
 .blogue-page {
@@ -625,6 +686,87 @@ body {
   font-size: clamp(11px, 1.3vw, 16px);
 }
 
+.home-page {
+  min-height: 0;
+  aspect-ratio: 1224 / 792;
+  display: grid;
+  grid-template-rows: 24% 61% 7% 8%;
+}
+
+.home-masthead {
+  height: auto;
+  min-height: 0;
+}
+
+.home-masthead .wordmark {
+  width: min(70%, 760px);
+}
+
+.home-content {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: 50.3% 49.7%;
+  background: white;
+}
+
+.home-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-message {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8% 4% 0;
+  color: var(--ink);
+  text-align: center;
+}
+
+.home-message h1 {
+  margin: 0 0 8%;
+  font-family: var(--display);
+  font-size: clamp(20px, 2.45vw, 30px);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.home-message p {
+  margin: 0 0 12%;
+  font-family: var(--display);
+  font-size: clamp(16px, 1.9vw, 24px);
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+.menu-link {
+  color: inherit;
+  font-family: var(--display);
+  font-size: clamp(16px, 1.8vw, 22px);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.menu-link:hover,
+.menu-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.home-footer {
+  padding-right: 11.5%;
+  padding-left: 11.5%;
+}
+
+.home-footer a,
+.home-footer span {
+  font-size: clamp(11px, 1.3vw, 16px);
+}
+
 @media (max-width: 600px) {
   body {
     padding: 0;
@@ -675,6 +817,37 @@ body {
 
   .season-page .wordmark {
     width: 58%;
+  }
+
+  .spring-summer-page {
+    aspect-ratio: auto;
+    grid-template-rows: 150px auto 42px 58px;
+  }
+
+  .spring-summer-page .masthead {
+    height: 150px;
+  }
+
+  .spring-summer-page .season-gallery {
+    display: block;
+    padding: 0 14px 24px;
+  }
+
+  .spring-summer-page .season-grid {
+    min-height: auto;
+  }
+
+  .spring-summer-page .look-card {
+    display: block;
+  }
+
+  .spring-summer-page .look-card img {
+    aspect-ratio: 0.62;
+  }
+
+  .spring-summer-page .look-caption {
+    min-height: auto;
+    font-size: clamp(10px, 1vw, 14px);
   }
 
   .season-label {
@@ -839,6 +1012,51 @@ body {
 
   .contact-card p {
     font-size: 14px;
+  }
+
+  .home-page {
+    aspect-ratio: auto;
+    grid-template-rows: 150px auto 42px 58px;
+  }
+
+  .home-masthead {
+    height: 150px;
+  }
+
+  .home-masthead .wordmark {
+    width: 58%;
+  }
+
+  .home-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-photo {
+    height: auto;
+    aspect-ratio: 1060 / 858;
+  }
+
+  .home-message {
+    min-height: 340px;
+    padding: 32px 18px;
+  }
+
+  .home-message h1 {
+    margin-bottom: 28px;
+    font-size: 24px;
+  }
+
+  .home-message p {
+    margin-bottom: 36px;
+    font-size: 18px;
+  }
+
+  .home-desktop-break {
+    display: none;
+  }
+
+  .menu-link {
+    font-size: 18px;
   }
 }
 

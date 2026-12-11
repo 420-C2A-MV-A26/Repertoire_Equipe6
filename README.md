@@ -1,7 +1,7 @@
 # Repertoire_Equipe6
 > All Dressed est un site editorial de défiliés de mode loceaux et de marque moins connus.Aussi il permet
 >  de partager ces créations ou ses coup de coeurs de sa scene local à une plus grand echelle de personne.
-![Aperçu du projet](./images/screenshot.png)
+![Aperçu du projet](./images/screenshot2.png)
 
 ---
 
@@ -98,18 +98,29 @@ create the blogue web page using this figma visual and using the same exact prop
 
 make this contacte page according to the figma visual
 
+create the home page according to the figma visual and make so that when you click on " voir la carte " is send you to the index page 
+
+make it so clicking on the title in index send you to the home page instead of the index
+
+make the spring summer page according to the figma visual using the same imagea and texte and make it so the texte uder the image only appears when the mouse is on the according image like in fall-winter also make it so the texte saying " prochaine collection?" appears also with the same timer 
+
+make it so tha the prochaine colections in springer summer sned you to fall winter and the prochaine ollection in fall winter send you to spring summer
+
 
 
 ## 💡 Utilisation
 
-1. Ouvrez votre navigateur à l'adresse : 
-2. Connectez-vous avec les identifiants de test ou créez un nouveau compte.
+1. Ouvrez votre navigateur à l'adresse : file:///Users/adam/Desktop/vscode/Repertoire_Equipe6/accueil.html 
+2. clicker sur voir le menu pour acceder à l'index
+3. à partir de l'index il est possible de voir les articles actuel
+4. aussi le blogue permet de paratager les découvert des fans et contacte permet de nous contacter
+5. le logo renvoyer à  l'index et le logo lorsque que à l'index renvoye au menu principal
 
 ---
 
 ## 🤝 Contributeurs
 Adam Jean-Mary
-
+Marie-Anh Nguyen
 ---
 
 ## 📄 Licence
