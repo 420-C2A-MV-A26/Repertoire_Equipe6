@@ -1,6 +1,6 @@
 # Repertoire_Equipe6
-> Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
-
+> All Dressed est un site editorial de défiliés de mode loceaux et de marque moins connus.Aussi il permet
+>  de partager ces créations ou ses coup de coeurs de sa scene local à une plus grand echelle de personne.
 ![Aperçu du projet](./images/screenshot.png)
 
 ---
@@ -51,12 +51,15 @@ Brainstorm d’idées de détails à incorporer au site pour le rendre plus esth
 ---
 
 ## ✨ Fonctionnalités
-
+Offre une vulgarisation de défiler pour permettre de compilier des défiler sous composer de 40 look en une petite capsule consumable en 5m minutes.
+permet de publier ou partager des créations apprécier qui demande plus d'attention que recu.
 
 ---
 
 ## 🛠️ Technologies utilisées
-
+Figma
+Vscode
+Github Agent
 
 ---
 
@@ -68,7 +71,7 @@ Font
 
 ## 📦 IA
 Vscode:
- 
+ Prompte de Adam: 
 https://www.figma.com/design/w4WZz16HBUwo02v9KBYE0e/Sans-titre?node-id=10-46&t=jlQQMfrRimWRXCjH-1 modifie le index pour que les texte sois comme se dossier figma 
 
 stop
@@ -79,8 +82,17 @@ change the layout to be the same
 
 change the blogue and contacte title
 
+use the same texte provided in the figma preview dont add text and make it so that the text appears once the mouse is drag on the coresponding image
 
 use the same texte provided in the figma preview dont add text and make it so that the text appears once the mouse is drag on the coresponding image
+
+make it so after 10 second a text saying " prochaine collection ? " appears next to the "buzigahill fall winter 26" text using the same font but in a smaller size
+
+https://www.figma.com/design/w4WZz16HBUwo02v9KBYE0e/Sans-titre?node-id=22-116&t=1OSg5MlZWoftP7wp-1 update the texte in he index web page according to this ifgma link
+
+make the À propos page according to he figma visual
+
+turn the image to the left of the text in negative color and make the texte bigger and take in concidertion the figma proportion
 
 ## 💡 Utilisation
 
@@ -90,8 +102,7 @@ use the same texte provided in the figma preview dont add text and make it so th
 ---
 
 ## 🤝 Contributeurs
-
-
+Adam Jean-Mary
 
 ---
 
