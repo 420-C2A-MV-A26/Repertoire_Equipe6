@@ -94,6 +94,12 @@ make the À propos page according to he figma visual
 
 turn the image to the left of the text in negative color and make the texte bigger and take in concidertion the figma proportion
 
+create the blogue web page using this figma visual and using the same exact proportion and image and text  
+
+make this contacte page according to the figma visual
+
+
+
 ## 💡 Utilisation
 
 1. Ouvrez votre navigateur à l'adresse : 
